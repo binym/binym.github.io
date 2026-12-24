@@ -1,9 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="sv">
 <head>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simon Binyamin — CV | Senior Fullstack & .NET Developer</title>
+<style>
+:root{--ink:#17243a;--muted:#617086;--accent:#2563eb;--accent2:#12b8a6;--line:#dce5ef;--paper:#fff;--bg:#edf2f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,"Segoe UI",Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.toolbar{position:sticky;top:0;z-index:10;background:#13243c;color:white;padding:12px 20px;display:flex;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 4px 18px #10213b22}
+.toolbar strong{letter-spacing:.04em}.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{border:1px solid #ffffff50;background:#ffffff12;color:white;border-radius:8px;padding:8px 13px;font-weight:600;cursor:pointer}button:hover{background:#ffffff28}
+.cv{max-width:1120px;margin:32px auto;background:var(--paper);box-shadow:0 18px 60px #24364e1a;display:grid;grid-template-columns:300px 1fr;min-height:100vh}
+aside{background:#13243c;color:#e8eff9;padding:34px 28px}
+main{padding:42px 48px}
+h1{font-size:38px;line-height:1.05;margin:0 0 10px;letter-spacing:-.04em}h2{font-size:17px;text-transform:uppercase;letter-spacing:.12em;margin:36px 0 17px;color:var(--accent);display:flex;align-items:center;gap:12px}h2:after{content:"";height:1px;background:var(--line);flex:1}
+h3{margin:0;font-size:17px}p{margin:8px 0;color:var(--muted)}.role{font-size:17px;color:var(--accent);font-weight:700}.intro{font-size:16px;max-width:740px}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);font-weight:800;margin-bottom:12px}
+.side-title{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#8fb4ff;margin:28px 0 12px}.contact{font-size:13px;line-height:1.9;overflow-wrap:anywhere}.side-copy{font-size:13px;color:#c5d2e3}.skill-group{margin:14px 0}.skill-group b{display:block;font-size:12px;color:#9ebcf0;margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{border:1px solid #ffffff26;background:#ffffff0d;color:#e4edf9;border-radius:5px;padding:3px 7px;font-size:11px}
+main .tag{background:#eff5ff;color:#31517d;border-color:#dbe8fb;font-size:12px}
+.metric{display:flex;align-items:center;gap:10px;font-size:12px;margin:7px 0}.meter{height:5px;background:#ffffff20;border-radius:8px;flex:1;overflow:hidden}.meter span{display:block;height:100%;background:var(--accent2);border-radius:8px}
+.job{padding:0 0 24px 20px;margin:0 0 22px;border-left:2px solid #dce8f8;position:relative}.job:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.job-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.date{font-size:12px;color:var(--accent);font-weight:700;white-space:nowrap}.client{font-weight:700;color:#354b68;font-size:13px;margin:3px 0 7px}.job p{font-size:14px;color:#53647b}.job .tags{margin-top:10px}
+.project{background:#f6f9fd;border:1px solid #e4edf6;border-radius:10px;padding:16px;margin:10px 0}.project h3{font-size:15px}.project p{font-size:13px}
+.education{margin:15px 0}.education small{color:var(--muted)}.lang{display:flex;justify-content:space-between;font-size:13px;border-bottom:1px solid #ffffff20;padding:7px 0}
+footer{margin-top:38px;font-size:11px;color:#9aa8bb;text-align:center}
+#search{width:100%;border:1px solid #d8e3f0;padding:10px 12px;border-radius:8px;margin:4px 0 15px;font:inherit}
+.hidden{display:none!important}
+@media(max-width:800px){.cv{grid-template-columns:1fr;margin:0}.toolbar{position:relative}aside,main{padding:28px 24px}h1{font-size:32px}main{padding-top:32px}}
+@media print{body{background:white;font-size:11px}.toolbar,#search{display:none!important}.cv{margin:0;max-width:none;box-shadow:none;grid-template-columns:260px 1fr}.side-title{break-after:avoid}main{padding:28px 32px}aside{padding:28px 22px}.job,.project{break-inside:avoid}a{color:inherit} @page{size:A4;margin:0}}
+</style>
 </head>
 <body>
-  Redirecting to GitHub…
+<div class="toolbar"><strong>SIMON BINYAMIN · DIGITAL CV</strong><div class="actions"><button onclick="toggleCompact()">Växla kompakt vy</button><button onclick="window.print()">Skriv ut / Spara PDF</button></div></div>
+<div class="cv">
+<aside>
+<div class="eyebrow">Senior software developer</div>
+<h1 style="font-size:29px;color:white">Simon<br>Binyamin</h1>
+<p class="side-copy">Fullstackutvecklare · .NET · Azure</p>
+<div class="side-title">Kontakt</div>
+<div class="contact">B3 Consulting Group<br>08-410 143 40<br><a href="mailto:info@b3.se">info@b3.se</a><br><a href="https://www.b3.se" target="_blank">www.b3.se</a></div>
+<div class="side-title">Teknikområden</div>
+<div class="skill-group"><b>Backend & arkitektur</b><div class="tags"><span class="tag">C#</span><span class="tag">.NET Core</span><span class="tag">.NET</span><span class="tag">Entity Framework</span><span class="tag">CQRS</span><span class="tag">MediatR</span><span class="tag">API</span><span class="tag">Repository Pattern</span></div></div>
+<div class="skill-group"><b>Frontend</b><div class="tags"><span class="tag">Angular</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">CSS / SCSS</span></div></div>
+<div class="skill-group"><b>Cloud & DevOps</b><div class="tags"><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Terraform</span><span class="tag">Azure DevOps</span></div></div>
+<div class="skill-group"><b>Data & integration</b><div class="tags"><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Cosmos DB</span><span class="tag">GraphQL</span><span class="tag">RabbitMQ</span><span class="tag">Redis</span><span class="tag">SignalR</span><span class="tag">Azure Service Bus</span></div></div>
+<div class="side-title">Kompetensnivå</div>
+<div class="metric">Hög <div class="meter"><span style="width:100%"></span></div></div><div class="side-copy">.NET Core, Angular, Azure, Backend, C#, CI/CD, Docker, Entity Framework, React, SQL Server, TypeScript, DevOps</div>
+<div class="metric" style="margin-top:12px">Medel <div class="meter"><span style="width:66%"></span></div></div><div class="side-copy">AWS, GraphQL, Kubernetes, Node.js, Python, RabbitMQ, Redis, SignalR</div>
+<div class="side-title">Språk</div><div class="lang"><span>Svenska</span><strong>Flytande</strong></div><div class="lang"><span>Engelska</span><strong>Flytande</strong></div>
+<div class="side-title">Certifieringar</div><div class="side-copy">AWS Certified Developer · 2025<br>Microsoft Azure Developer Associate · 2020</div>
+</aside>
+<main>
+<div class="eyebrow">CV · Stockholm</div>
+<h1>Simon Binyamin</h1>
+<div class="role">Senior Fullstackutvecklare | C# / .NET / Azure</div>
+<p class="intro">Simon har erfarenhet från flera områden inom systemutveckling, men trivs bäst med att utveckla i C#. Han har bland annat byggt portaler i C#/.NET Core och TypeScript för att ta emot och skicka information genom API-baserad infrastruktur. Simon är social och positiv, ser möjligheter och arbetar strukturerat och metodiskt med problemlösning. Han drivs av att lära sig mer och utveckla de organisationer han arbetar med.</p>
+<h2>Utvalda projekt</h2>
+<div class="project"><h3>Modern realtidsplattform · .NET 9 / Azure</h3><p>Utveckling av frontend och backend från grunden. Frontend visar realtidsdata via SignalR; backend använder MediatR och CQRS enligt Onion-arkitektur. Azure Service Bus tar emot kömeddelanden och lagrar inkommande data i databasen.</p><div class="tags"><span class="tag">.NET 9</span><span class="tag">SignalR</span><span class="tag">CQRS</span><span class="tag">Onion Architecture</span><span class="tag">Azure Service Bus</span></div></div>
+<div class="project"><h3>Consid Vulnerability Scanner</h3><p>Vidareutveckling av lösning för realtids-PEN-testning av webbapplikationer. React/TypeScript frontend och Node.js/Azure Functions backend, integration med OWASP ZAP, JWT-autentisering och migrering från Cosmos DB till MySQL med Prisma.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Azure Functions</span><span class="tag">OWASP ZAP</span><span class="tag">MySQL</span><span class="tag">Prisma</span></div></div>
+<div class="project"><h3>Presto · Multitenant kundportal</h3><p>Designade arkitektur och utvecklade portal med Angular 17/18 och .NET 8. Ansvarade för onboarding och mentorskap för juniora utvecklare samt bidrog till mobilappens Kotlin-arkitektur.</p><div class="tags"><span class="tag">Angular</span><span class="tag">.NET 8</span><span class="tag">Azure</span><span class="tag">Tech Lead</span><span class="tag">Kotlin</span></div></div>
+<h2>Erfarenhet</h2>
+<input id="search" type="search" placeholder="Filtrera erfarenheter eller tekniker… (t.ex. Azure, Angular, Volkswagen)" aria-label="Sök erfarenheter">
+<section class="job searchable"><div class="job-head"><h3>Integrationsutvecklare</h3><span class="date">Mars 2026 – pågående</span></div><div class="client">Rebel and Bird · Uppdrag hos Epiroc | Stockholm</div><p>Design, utveckling och förvaltning av moderna integrationslösningar i Azure. Arbetar med .NET 8, Azure Functions, API Management och proxy-API:er för säker och skalbar systemkommunikation. Implementerar eventdrivna integrationsmönster med Azure Service Bus, meddelandeköer och Pub/Sub.</p><div class="tags"><span class="tag">Azure</span><span class="tag">.NET 8</span><span class="tag">API Management</span><span class="tag">Service Bus</span><span class="tag">Pub/Sub</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Maj 2025 – mars 2026</span></div><div class="client">Consid · CityMail</div><p>Systemutveckling i webbapplikationer och integrationsnära lösningar inom verksamhet för post- och logistikleveranser.</p><div class="tags"><span class="tag">Webbapplikationer</span><span class="tag">Backend</span><span class="tag">Frontend</span><span class="tag">Azure</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Fullstackutvecklare</h3><span class="date">Jan 2025 – maj 2025</span></div><div class="client">Consid · Vulnerability Scanner</div><p>Vidareutvecklade säkerhetslösning med React/TypeScript, Node.js och Azure Functions. Implementerade JWT-autentisering och databasbyte till MySQL/Prisma.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Azure Functions</span><span class="tag">JWT</span><span class="tag">Prisma</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Fullstackutvecklare</h3><span class="date">Aug 2024 – jan 2025</span></div><div class="client">Volkswagen Group</div><p>Vidareutveckling av backendapplikationer för dataanonymisering. Arbetade med Terraform/IaC i Azure, API-gateway för säker routing, KeyVault och återanvändbart NuGet-paket.</p><div class="tags"><span class="tag">C#</span><span class="tag">.NET Core</span><span class="tag">Terraform</span><span class="tag">Azure</span><span class="tag">Angular</span><span class="tag">KeyVault</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Sep 2023 – aug 2024</span></div><div class="client">Presto</div><p>Utvecklade multitenant webbportal för kunder att administrera enheter. Angular 17/18, TypeScript och .NET 8 med UnitOfWork/EF Core. Designade arkitektur, mentorade utvecklare och ansvarade för onboarding.</p><div class="tags"><span class="tag">Angular</span><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">Azure FrontDoor</span><span class="tag">Kotlin</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Okt 2021 – sep 2023</span></div><div class="client">Aditro Pay / Aditro</div><p>Utvecklade webbportal för lönespecifikationer och relaterade funktioner med Angular och .NET 6. Ansvarade för arkitektur och komplett JWT-autentisering med inloggning, roller, rättigheter och säker tokenhantering. Azure, Docker och Kubernetes för hosting och deployment.</p><div class="tags"><span class="tag">Angular</span><span class="tag">.NET 6</span><span class="tag">SQL Server</span><span class="tag">JWT</span><span class="tag">Docker</span><span class="tag">Kubernetes</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Feb 2020 – okt 2021</span></div><div class="client">Avalon Innovation · Jula</div><p>Fullstackutveckling av avancerad webbapplikation med GraphQL, RabbitMQ, grafdatabaser, Cosmos DB och Redis för skalbarhet och caching. Angular frontend och .NET backend.</p><div class="tags"><span class="tag">GraphQL</span><span class="tag">RabbitMQ</span><span class="tag">Cosmos DB</span><span class="tag">Redis</span><span class="tag">Angular</span><span class="tag">.NET</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Jan 2019 – feb 2020</span></div><div class="client">Avalon Innovation · Tjeders Industri / Tjeder Life</div><p>Utvecklade tjänsteplattform för intelligent larmhantering och hälsoövervakning som kopplade samman hjälpmedel och larmkällor. React frontend och .NET Framework 4.8 backend på Windows Server.</p><div class="tags"><span class="tag">React</span><span class="tag">.NET Framework</span><span class="tag">Windows Server</span></div></section>
+<section class="job searchable"><div class="job-head"><h3>Systemutvecklare</h3><span class="date">Nov 2017 – jan 2019</span></div><div class="client">Avalon Innovation · Scania</div><p>Utveckling av MES-applikation för artikelspårning och unik ID-tilldelning. Angular/Node frontend och .NET Core backend, SignalR för realtidsuppdateringar samt GitLab CI/CD och serverless Lambda-händelser.</p><div class="tags"><span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">.NET Core</span><span class="tag">SignalR</span><span class="tag">GitLab CI/CD</span><span class="tag">AWS Lambda</span></div></section>
+<h2>Utbildning</h2><div class="education searchable"><h3>MSc Software Engineering of Distributed Systems</h3><small>WO · 2020–2023</small></div><div class="education searchable"><h3>Kandidatexamen i informationssystem, Systemutveckling</h3><small>HBO · 2015–2018</small></div>
+<h2>Publikation</h2><p><strong>A comparative study of application programming interface performance in .NET Framework and .NET Core</strong><br><a href="https://kth.diva-portal.org/smash/get/diva2:1800866/FULLTEXT01.pdf" target="_blank">Läs publikationen hos KTH DiVA ↗</a></p>
+<footer>CV baserat på underlaget från B3 Consulting Group · Simon Binyamin</footer>
+</main>
+</div>
+<script>
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();document.querySelectorAll('.searchable').forEach(el=>el.classList.toggle('hidden',!el.innerText.toLowerCase().includes(q)));});
+function toggleCompact(){document.body.classList.toggle('compact');const on=document.body.classList.contains('compact');document.querySelectorAll('.job p,.project p').forEach(p=>p.style.display=on?'none':'');document.querySelectorAll('.job,.project').forEach(el=>el.style.paddingBottom=on?'8px':'');}
+</script>
 </body>
 </html>
